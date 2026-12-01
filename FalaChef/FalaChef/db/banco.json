@@ -1,0 +1,66 @@
+{
+  "chefs": [
+    {
+      "id": 1,
+      "nome": "Henrique Fogaça",
+      "primeiro_nome": "Henrique",
+      "sobrenome": "Fogaça",
+      "genero": "Masculino",
+      "pais": "Brasil",
+      "descricao": "Chef brasileiro conhecido pela gastronomia contemporânea e autoral.",
+      "imagem": "IMG/henrique-fogaca.png"
+    },
+    {
+      "id": 2,
+      "nome": "Érick Jacquin",
+      "primeiro_nome": "Érick",
+      "sobrenome": "Jacquin",
+      "genero": "Masculino",
+      "pais": "França",
+      "descricao": "Chef francês radicado no Brasil, referência na alta gastronomia francesa.",
+      "imagem": "IMG/erick-jacquin.png"
+    },
+    {
+      "id": 3,
+      "nome": "Alex Atala",
+      "primeiro_nome": "Alex",
+      "sobrenome": "Atala",
+      "genero": "Masculino",
+      "pais": "Brasil",
+      "descricao": "Chef renomado pela valorização dos ingredientes nativos brasileiros.",
+      "imagem": "IMG/alex-atala.png"
+    },
+    {
+      "id": 4,
+      "nome": "Helena Rizzo",
+      "primeiro_nome": "Helena",
+      "sobrenome": "Rizzo",
+      "genero": "Feminino",
+      "pais": "Brasil",
+      "descricao": "Chef premiada internacionalmente pela culinária criativa e afetiva.",
+      "imagem": "IMG/helena-rizzo.png"
+    }
+  ],
+  "receitas": [
+    {
+      "id": 1,
+      "titulo": "Sandwich com maionese Salsaretti",
+      "chef": "Henrique Fogaça",
+      "categoria": "Em alta",
+      "descricao": "Sanduíche artesanal preparado pelo Chef Henrique Fogaça.",
+      "ingredientes": "Pão artesanal, maionese Salsaretti, carne grelhada, queijo, folhas frescas",
+      "modo_preparo": "Grelhe a carne no ponto desejado, monte no pão tostado com maionese Salsaretti e sirva.",
+      "imagem": "IMG/henrique-fogaca.png"
+    },
+    {
+      "id": 2,
+      "titulo": "Petit Gâteau Clássico",
+      "chef": "Érick Jacquin",
+      "categoria": "Sobremesas",
+      "descricao": "Bolinho quente de chocolate com interior cremoso.",
+      "ingredientes": "Chocolate meio amargo, manteiga, ovos, açúcar, farinha de trigo",
+      "modo_preparo": "Derreta o chocolate com a manteiga, misture os ovos e o açúcar, incorpore a farinha e asse por 8 minutos.",
+      "imagem": "IMG/erick-jacquin.png"
+    }
+  ]
+}

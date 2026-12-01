@@ -1,0 +1,27 @@
+PROJETO FALA CHEF - COMPLETO E INTEGRADO (MySQL)
+================================================
+
+0. INSTALAÇÃO (BANCO DE DADOS MYSQL):
+- Requisitos: PHP 8+ com extensão PDO MySQL e MySQL/MariaDB (ex.: XAMPP).
+- Copie a pasta do projeto para htdocs (ex.: C:/xampp/htdocs/fala-chef).
+- Abra o phpMyAdmin > aba "Importar" > escolha o arquivo bd.sql > Executar.
+  (ou no terminal: mysql -u root -p < bd.sql). Isso cria o banco "falachef",
+  as tabelas e os dados iniciais (usuário chef, chefs e receitas de exemplo).
+- Se o seu MySQL tiver usuário/senha diferentes de root / (vazio),
+  altere os dados no arquivo conexao.php.
+- Todo cadastro e consulta (usuários, chefs, receitas, busca) usa o MySQL.
+  Os arquivos JSON antigos não são mais usados.
+
+1. ORDEM DE NAVEGAÇÃO DO SITE:
+- Ao abrir http://localhost/fala-chef/ , a primeira tela é o LOGIN / CADASTRO (login.php).
+- Login padrão:
+    Usuário: chef
+    Senha: 123
+  (Ou clique em "cadastrar" para criar sua própria conta na hora!)
+- Após entrar, você vai direto para a PÁGINA PRINCIPAL (home.php).
+- Pelo menu superior você acessa todas as telas:
+  Início (home.php) -> Buscar (buscar.php) -> Chefs (chefs.php) -> Postar (postar-receita.php) -> Gerenciar (gerenciar-chef.php) -> Perfil (perfil.php, onde há a opção "Sair da conta").
+
+2. IMAGENS NA PASTA IMG/:
+- As suas fotos dos chefs (alex-atala.jpg, erick-jacquin.jpg, helena-rizzo.jpg, henrique-fogaca.jpg) já estão mantidas dentro de IMG/!
+- Se quiser adicionar a ilustração do gatinho chef, basta salvar como IMG/avatar-perfil.png.
